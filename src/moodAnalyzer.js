@@ -79,7 +79,7 @@ Valid moods only: happy, energetic, sad, melancholic, tense, calm`
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      model: 'llama3-8b-8192',
+      model: 'llama-3.3-70b-versatile',
       messages: [{ role: 'user', content: prompt }],
       max_tokens: 150,
       temperature: 0.3,
