@@ -110,7 +110,7 @@ Valid moods only: happy, energetic, sad, melancholic, tense, calm`
     rawEmotion: label,
     confidence: parsed.confidence ?? 0.75,
     source: 'groq-ai',
-    model: 'llama3-8b-8192',
+    model: 'llama-3.3-70b-versatile',
     reasoning: parsed.reasoning,
     predictions: [{ emotion: label, score: parsed.confidence ?? 0.75 }],
     ...profile,
